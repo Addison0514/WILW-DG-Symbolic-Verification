@@ -1,0 +1,167 @@
+{
+  "case": "P2_semi",
+  "variables": [
+    "eta",
+    "t=h^2"
+  ],
+  "normalization": "monic in s",
+  "polynomials": {
+    "A0": {
+      "degree": [
+        6,
+        1
+      ],
+      "bernstein_count": 14,
+      "min_scaled": "26",
+      "max_scaled": "34800",
+      "sign": 1
+    },
+    "Aend": {
+      "degree": [
+        3,
+        1
+      ],
+      "bernstein_count": 8,
+      "min_scaled": "93600",
+      "max_scaled": "1728000",
+      "sign": 1
+    },
+    "D1": {
+      "degree": [
+        6,
+        1
+      ],
+      "bernstein_count": 14,
+      "min_scaled": "468",
+      "max_scaled": "475487",
+      "sign": 1
+    },
+    "D2": {
+      "degree": [
+        12,
+        2
+      ],
+      "bernstein_count": 39,
+      "min_scaled": "1342536",
+      "max_scaled": "2311064929326",
+      "sign": 1
+    },
+    "D3": {
+      "degree": [
+        18,
+        3
+      ],
+      "bernstein_count": 76,
+      "min_scaled": "14644041984",
+      "max_scaled": "52756082872799146128",
+      "sign": 1
+    },
+    "D4": {
+      "degree": [
+        23,
+        4
+      ],
+      "bernstein_count": 120,
+      "min_scaled": "439504337885184",
+      "max_scaled": "824506088328816872938526016",
+      "sign": 1
+    },
+    "D5": {
+      "degree": [
+        27,
+        5
+      ],
+      "bernstein_count": 168,
+      "min_scaled": "27702801152008519680",
+      "max_scaled": "9216740427621636922514192734433280",
+      "sign": 1
+    }
+  },
+  "rows": [
+    {
+      "row": 1,
+      "power": 0,
+      "numerator": [],
+      "denominator": [],
+      "value_at_half": "1",
+      "sign": 1
+    },
+    {
+      "row": 2,
+      "power": 0,
+      "numerator": [
+        "D1"
+      ],
+      "denominator": [
+        "A0"
+      ],
+      "value_at_half": "126219/8620",
+      "sign": 1
+    },
+    {
+      "row": 3,
+      "power": 0,
+      "numerator": [
+        "D2"
+      ],
+      "denominator": [
+        "A0",
+        "D1"
+      ],
+      "value_at_half": "2577426617/36266926",
+      "sign": 1
+    },
+    {
+      "row": 4,
+      "power": 0,
+      "numerator": [
+        "D3"
+      ],
+      "denominator": [
+        "A0",
+        "D2"
+      ],
+      "value_at_half": "5953209930108057/27771771798175",
+      "sign": 1
+    },
+    {
+      "row": 5,
+      "power": 0,
+      "numerator": [
+        "D4"
+      ],
+      "denominator": [
+        "A0",
+        "D3"
+      ],
+      "value_at_half": "1398200939810822891502/4276389133127620945",
+      "sign": 1
+    },
+    {
+      "row": 6,
+      "power": 0,
+      "numerator": [
+        "D5"
+      ],
+      "denominator": [
+        "A0",
+        "D4"
+      ],
+      "value_at_half": "15628903236296276178152/44109545092846191351",
+      "sign": 1
+    },
+    {
+      "row": 7,
+      "power": 0,
+      "numerator": [
+        "Aend"
+      ],
+      "denominator": [
+        "A0"
+      ],
+      "value_at_half": "182160/431",
+      "sign": 1
+    }
+  ],
+  "polynomial_file": "P2_semi.polynomials.json.gz"
+}

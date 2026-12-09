@@ -1,0 +1,121 @@
+{
+  "case": "P1_full",
+  "variables": [
+    "eta",
+    "t=h^2"
+  ],
+  "normalization": "monic in s",
+  "polynomials": {
+    "A0": {
+      "degree": [
+        6,
+        0
+      ],
+      "bernstein_count": 7,
+      "min_scaled": "4648336",
+      "max_scaled": "2726776968",
+      "sign": 1
+    },
+    "Aend": {
+      "degree": [
+        4,
+        0
+      ],
+      "bernstein_count": 5,
+      "min_scaled": "110224",
+      "max_scaled": "7713616",
+      "sign": 1
+    },
+    "D1": {
+      "degree": [
+        6,
+        0
+      ],
+      "bernstein_count": 7,
+      "min_scaled": "6036800",
+      "max_scaled": "3161441370",
+      "sign": 1
+    },
+    "D2": {
+      "degree": [
+        12,
+        0
+      ],
+      "bernstein_count": 13,
+      "min_scaled": "16153221145600",
+      "max_scaled": "8059522237159544608",
+      "sign": 1
+    },
+    "D3": {
+      "degree": [
+        17,
+        0
+      ],
+      "bernstein_count": 18,
+      "min_scaled": "10999146188800000000",
+      "max_scaled": "2218345176471238702951148768",
+      "sign": 1
+    }
+  },
+  "rows": [
+    {
+      "row": 1,
+      "power": 0,
+      "numerator": [],
+      "denominator": [],
+      "value_at_half": "1",
+      "sign": 1
+    },
+    {
+      "row": 2,
+      "power": 0,
+      "numerator": [
+        "D1"
+      ],
+      "denominator": [
+        "A0"
+      ],
+      "value_at_half": "195221645/168900151",
+      "sign": 1
+    },
+    {
+      "row": 3,
+      "power": 0,
+      "numerator": [
+        "D2"
+      ],
+      "denominator": [
+        "A0",
+        "D1"
+      ],
+      "value_at_half": "98947611908804188/230810757232778765",
+      "sign": 1
+    },
+    {
+      "row": 4,
+      "power": 0,
+      "numerator": [
+        "D3"
+      ],
+      "denominator": [
+        "A0",
+        "D2"
+      ],
+      "value_at_half": "15396235430635671725559058/204725265757958713387246753",
+      "sign": 1
+    },
+    {
+      "row": 5,
+      "power": 0,
+      "numerator": [
+        "Aend"
+      ],
+      "denominator": [
+        "A0"
+      ],
+      "value_at_half": "72914824/8276107399",
+      "sign": 1
+    }
+  ],
+  "polynomial_file": "P1_full.polynomials.json.gz"
+}

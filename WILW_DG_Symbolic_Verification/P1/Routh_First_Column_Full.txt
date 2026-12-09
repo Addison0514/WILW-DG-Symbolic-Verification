@@ -1,0 +1,84 @@
+WILW P1 | full | exact Routh first column
+Object: two-cell inflow block. Normalization: analyzed polynomial monic in s.
+Direct step: lambda = 1/3, Delta t = h/3.
+v = h^2. P1 coefficients are independent of v.
+Cayley variable s = (z-1)/(z+1), where z is an RK3 amplification factor.
+Multiply every listed row by det(I+G) for the unnormalized polynomial det(I-G+s(I+G)).
+Physical parameter range: 0 <= eta = delta/h < 1, 0 < v <= 1.
+Every named polynomial used below is given explicitly in the coefficient tables.
+
+R(1,1) = 1
+R(2,1) = (D1)/(A0)
+R(3,1) = (D2)/(A0*D1)
+R(4,1) = (D3)/(A0*D2)
+R(5,1) = (Aend)/(A0)
+
+Exact certification and reference values at (eta,v)=(1/2,1/2)
+row 1: sign +1; value 1
+row 2: sign +1; value 195221645/168900151
+row 3: sign +1; value 98947611908804188/230810757232778765
+row 4: sign +1; value 15396235430635671725559058/204725265757958713387246753
+row 5: sign +1; value 72914824/8276107399
+
+Integer coefficients. For each name P, P(eta,v) = sum_i sum_j c[i,j]*eta^i*v^j.
+Each printed line gives i and the full list [c[i,0],c[i,1],...]. Missing higher powers are zero.
+
+A0
+i=0: [4648336]
+i=1: [44562168]
+i=2: [167438340]
+i=3: [307500624]
+i=4: [284298336]
+i=5: [127226538]
+i=6: [21959667]
+
+Aend
+i=0: [110224]
+i=1: [772488]
+i=2: [1764180]
+i=3: [1426896]
+i=4: [374706]
+
+D1
+i=0: [6036800]
+i=1: [55122480]
+i=2: [196678368]
+i=3: [344406816]
+i=4: [306373914]
+i=5: [132834006]
+i=6: [22313961]
+
+D2
+i=0: [16153221145600]
+i=1: [284813523816192]
+i=2: [2230307723710080]
+i=3: [10232699434788672]
+i=4: [30564759230051040]
+i=5: [62486929575605232]
+i=6: [89521488802383768]
+i=7: [90506042881514208]
+i=8: [64129513047069636]
+i=9: [31113308630245536]
+i=10: [9835230270319956]
+i=11: [1823935140898632]
+i=12: [150501151268388]
+
+D3
+i=0: [10999146188800000000]
+i=1: [277503161582223360000]
+i=2: [3220689893188598562816]
+i=3: [22819722224223977127936]
+i=4: [110481218780367020617728]
+i=5: [387673482000761766586368]
+i=6: [1020547349213603928311808]
+i=7: [2058262885458423173979648]
+i=8: [3219486680413184544679680]
+i=9: [3928204930973548626549504]
+i=10: [3739517159006892768322752]
+i=11: [2762707434844779083669472]
+i=12: [1565412700752765472851936]
+i=13: [666473388790709391847272]
+i=14: [206061500737042305306516]
+i=15: [43637615311542757017048]
+i=16: [5657003590713993216198]
+i=17: [338362106323035563568]

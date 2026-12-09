@@ -1,0 +1,49 @@
+WILW P1 | semi | exact Routh first column
+Object: two-cell inflow block. Normalization: analyzed polynomial monic in s.
+v = h^2. P1 coefficients are independent of v.
+Physical parameter range: 0 <= eta = delta/h < 1, 0 < v <= 1.
+Every named polynomial used below is given explicitly in the coefficient tables.
+
+R(1,1) = 1
+R(2,1) = (D1)/(A0)
+R(3,1) = (D2)/(A0*D1)
+R(4,1) = (D3)/(A0*D2)
+R(5,1) = (Aend)/(A0)
+
+Exact certification and reference values at (eta,v)=(1/2,1/2)
+row 1: sign +1; value 1
+row 2: sign +1; value 331/46
+row 3: sign +1; value 125324/7613
+row 4: sign +1; value 547764/31331
+row 5: sign +1; value 288/23
+
+Integer coefficients. For each name P, P(eta,v) = sum_i sum_j c[i,j]*eta^i*v^j.
+Each printed line gives i and the full list [c[i,0],c[i,1],...]. Missing higher powers are zero.
+
+A0
+i=0: [4]
+i=1: [12]
+i=2: [6]
+
+Aend
+i=0: [144]
+
+D1
+i=0: [32]
+i=1: [82]
+i=2: [39]
+
+D2
+i=0: [2816]
+i=1: [12448]
+i=2: [19536]
+i=3: [12528]
+i=4: [2808]
+
+D3
+i=0: [393216]
+i=1: [2039808]
+i=2: [4215744]
+i=3: [4297536]
+i=4: [2124144]
+i=5: [404352]

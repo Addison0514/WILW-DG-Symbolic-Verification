@@ -1,0 +1,121 @@
+{
+  "case": "P1_semi",
+  "variables": [
+    "eta",
+    "t=h^2"
+  ],
+  "normalization": "monic in s",
+  "polynomials": {
+    "A0": {
+      "degree": [
+        2,
+        0
+      ],
+      "bernstein_count": 3,
+      "min_scaled": "4",
+      "max_scaled": "22",
+      "sign": 1
+    },
+    "Aend": {
+      "degree": [
+        0,
+        0
+      ],
+      "bernstein_count": 1,
+      "min_scaled": "144",
+      "max_scaled": "144",
+      "sign": 1
+    },
+    "D1": {
+      "degree": [
+        2,
+        0
+      ],
+      "bernstein_count": 3,
+      "min_scaled": "32",
+      "max_scaled": "153",
+      "sign": 1
+    },
+    "D2": {
+      "degree": [
+        4,
+        0
+      ],
+      "bernstein_count": 5,
+      "min_scaled": "2816",
+      "max_scaled": "100208",
+      "sign": 1
+    },
+    "D3": {
+      "degree": [
+        5,
+        0
+      ],
+      "bernstein_count": 6,
+      "min_scaled": "393216",
+      "max_scaled": "33491760",
+      "sign": 1
+    }
+  },
+  "rows": [
+    {
+      "row": 1,
+      "power": 0,
+      "numerator": [],
+      "denominator": [],
+      "value_at_half": "1",
+      "sign": 1
+    },
+    {
+      "row": 2,
+      "power": 0,
+      "numerator": [
+        "D1"
+      ],
+      "denominator": [
+        "A0"
+      ],
+      "value_at_half": "331/46",
+      "sign": 1
+    },
+    {
+      "row": 3,
+      "power": 0,
+      "numerator": [
+        "D2"
+      ],
+      "denominator": [
+        "A0",
+        "D1"
+      ],
+      "value_at_half": "125324/7613",
+      "sign": 1
+    },
+    {
+      "row": 4,
+      "power": 0,
+      "numerator": [
+        "D3"
+      ],
+      "denominator": [
+        "A0",
+        "D2"
+      ],
+      "value_at_half": "547764/31331",
+      "sign": 1
+    },
+    {
+      "row": 5,
+      "power": 0,
+      "numerator": [
+        "Aend"
+      ],
+      "denominator": [
+        "A0"
+      ],
+      "value_at_half": "288/23",
+      "sign": 1
+    }
+  ],
+  "polynomial_file": "P1_semi.polynomials.json.gz"
+}
